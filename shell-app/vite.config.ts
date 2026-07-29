@@ -1,32 +1,18 @@
-import { fileURLToPath, URL } from "node:url";
+import { fileURLToPath, URL } from 'node:url'
 
-import { defineConfig } from "vite";
-import vue from "@vitejs/plugin-vue";
-import vueJsx from "@vitejs/plugin-vue-jsx";
-import vueDevTools from "vite-plugin-vue-devtools";
-import tailwindcss from "@tailwindcss/vite";
-import federation from "@originjs/vite-plugin-federation";
+import { federation } from '@module-federation/vite'
+import tailwindcss from '@tailwindcss/vite'
+import vue from '@vitejs/plugin-vue'
+import { defineConfig } from 'vite'
+import vueDevTools from 'vite-plugin-vue-devtools'
+import mfConfig from './module-federation.config'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [
-    vue(),
-    vueJsx(),
-    tailwindcss(),
-    vueDevTools(),
-
-    federation({
-      name: "shell",
-      remotes: {
-        header: "http://localhost:4173/assets/remoteEntry.js",
-        "right-sidebar": "http://localhost:4174/assets/remoteEntry.js",
-      },
-      shared: ["vue", "vue-router", "pinia"],
-    }),
-  ],
+  plugins: [federation(mfConfig), vue(), tailwindcss(), vueDevTools(), ],
   resolve: {
     alias: {
-      "@": fileURLToPath(new URL("./src", import.meta.url)),
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-});
+})
