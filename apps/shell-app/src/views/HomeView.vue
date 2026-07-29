@@ -3,6 +3,6 @@
 
 <template>
   <main class="p-8">
-    <h1 class="text-4xl font-bold">Testando</h1>
+    <h1 class="text-4xl font-bold text-primary">Testando</h1>
   </main>
 </template>

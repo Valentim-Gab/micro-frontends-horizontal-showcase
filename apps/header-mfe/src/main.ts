@@ -1,4 +1,5 @@
 import './assets/main.css'
+import "@showcase/design-system/styles/tokens.css";
 
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'

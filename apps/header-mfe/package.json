@@ -1,5 +1,5 @@
 {
-  "name": "shell-app",
+  "name": "header-mfe",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -20,13 +20,13 @@
     "pinia": "^4.0.2",
     "tailwindcss": "^4.3.3",
     "vue": "^3.5.40",
-    "vue-router": "^5.2.0"
+    "vue-router": "^5.2.0",
+    "@showcase/design-system": "workspace:*"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
     "@types/node": "^24.13.3",
     "@vitejs/plugin-vue": "^6.0.8",
-    "@vitejs/plugin-vue-jsx": "^5.1.6",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/tsconfig": "^0.9.1",
     "eslint": "^10.7.0",
@@ -44,6 +44,6 @@
     "vue-tsc": "^3.3.7"
   },
   "engines": {
-    "node": "^22.18.0 || >=24.12.0"
+    "node": ">=22.18.0"
   }
 }
