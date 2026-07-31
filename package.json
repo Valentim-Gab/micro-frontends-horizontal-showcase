@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "dev": "pnpm --parallel --filter shell-app --filter header-mfe --filter right-sidebar-mfe dev"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@showcase/shared",
+  "version": "0.0.6",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
